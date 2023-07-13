@@ -22,7 +22,7 @@ Ample witnesses avoids problems of accidental lockout from a multisig group whic
 
 ## Table of minimum required, or ample, number of participants
 
-N = Number of total participants
+N = Number of total participants\
 M = Number of participants needed to get the guarantees of "ample"
 
 ![image](https://github.com/WebOfTrust/WOT-terms/assets/65027257/01363aeb-7055-4413-bbc4-8f89325e703a)
