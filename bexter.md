@@ -1,6 +1,6 @@
 ## Definition
 
-The class variable length text that is used in CESR and preserves the round-trip transposability using Base64-only encoding even though the text variable length.
+The class variable length text that is used in CESR and preserves the round-trip transposability using Base64 URL safe-only encoding even though the text variable length.
 
 ## More details
 From [readthedocs.io](https://keripy.readthedocs.io/en/latest/?badge=latest)
