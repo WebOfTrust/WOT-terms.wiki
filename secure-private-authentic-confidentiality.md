@@ -4,7 +4,8 @@ Related:
 https://www.usenix.org/system/files/sec22-cohen.pdf
 
 ## Reason
-If someone has set up a public AID, with public Witnesses we don't have a mechanism to support communication with this | TBW |
+If someone has set up a public AID, with public Witnesses we don't have a mechanism to support private communication with this AID
+| TBW |
 
 ## Details
 [SPAC paper](https://github.com/SmithSamuelM/Papers/blob/master/whitepapers/SPAC_Message.md)
