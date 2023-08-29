@@ -6,6 +6,7 @@ A way to share the key to blind/unblind the state of a TEL is
 - [HTOP, HMAC-Based One-Time Password](https://datatracker.ietf.org/doc/html/rfc6238)
 - [Time-Based One-Time Password](https://datatracker.ietf.org/doc/html/rfc6238)
 - HDKM, Hierarchical Deterministic Key Management, based on a shared master key you could split off subkeys in a predictable manner.
+
 The blinding is performed by the issuer, the issuee could request the blinding.
 
 ## Example
