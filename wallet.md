@@ -11,11 +11,11 @@ In a broader context a wallet can be seen as software and sometimes hardware tha
 [More about cryto Wallets](https://cryptocurrencyfacts.com/what-is-a-cryptocurrency-wallet/).
 
 ## Functions
-In addition to this basic function of **storing the keys**, it's also used to storing [verifiable credentials (VCs)](verifiable-credential-(VC)). A cryptocurrency wallet more often also offers the functionality of **[encrypting](https://en.wikipedia.org/wiki/Encrypting)** and/or **[signing](https://en.wikipedia.org/wiki/Digital_signature)** information.\
+In addition to this basic function of **storing the keys**, it's also used to storing [verifiable credentials (VCs)](verifiable-credential). A cryptocurrency wallet more often also offers the functionality of **[encrypting](https://en.wikipedia.org/wiki/Encrypting)** and/or **[signing](https://en.wikipedia.org/wiki/Digital_signature)** information.\
 Signing can for example result in executing a [smart contract](https://en.wikipedia.org/wiki/Smart_contract), a cryptocurrency transaction, [identification](https://en.wikipedia.org/wiki/Digital_signature#Authentication) or [legally signing](https://en.wikipedia.org/wiki/Electronic_signature) a 'document'.\
 More on source [Wikipedia](https://en.wikipedia.org/wiki/Cryptocurrency_wallet)
 
 ## KERI and ACDC related
-A 'wallet' in KERI would typically refer to the basic function of **storing the keys**, a wallet in ACDC is more focussed on storing [verifiable credentials (VCs)](verifiable-credential-(VC)).\
+A 'wallet' in KERI would typically refer to the basic function of **storing the keys**, a wallet in ACDC is more focussed on storing [verifiable credentials (VCs)](verifiable-credential).\
 KERI explicitly distinguishes [keystore](keystone) and [wallet](wallet); the latter being a superset of the former. [Keep](keep) is KERI's and ACDC's user interface with Keripy agent API as a back end.
 
