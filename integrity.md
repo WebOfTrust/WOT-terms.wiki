@@ -6,7 +6,7 @@ In KERI's "security first" approach Authenticity includes _technical integrity_ 
 1. [internal consistency](internal-inconsistency)
 2. external consistency or [duplicity](duplicity) evident
 
-Integrity in ACDCs is "self-verifying": the [SAID](self-adressing-identifier) that is contained in the data is also the of hash of the data.
+Integrity in ACDCs is "self-verifying": the [SAID](self-addressing-identifier) that is contained in the data is also the of hash of the data.
 
 The integrity of streaming data in [CESR](composable-event-streaming-representation) and [CESR proof signatures](cesr-proof-signatures) is established by code tables and verifiable by the mere (killer-)feature: round-robin [composability](composability). If you can toggle between the text - and binary representation, _then that's the integrity proof_, if not, then it's provably lacking integrity.
 
