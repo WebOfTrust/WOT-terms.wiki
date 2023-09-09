@@ -16,7 +16,7 @@ and concretely
 
 ## Validation
 
-Validation is done based on [BADA](#best-available-data-acceptance-mechanism) More in 
+Validation is done based on [BADA](best-available-data-acceptance-mechanism) More in 
 [KERI OOBI draft spec](https://hackmd.io/MxTAIBQTRkWU4-w140tNuA?view) and [KERI OOBI explained - draft](https://medium.com/p/510467856035).
 
 ## High-end definition
