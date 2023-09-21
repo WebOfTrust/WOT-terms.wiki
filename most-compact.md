@@ -8,5 +8,5 @@ Multiple forms of a single ACDC can be called the "most compact" version given t
 This form is a part of the graduated disclosure objective.
 
 ## See also
-[Fully (expanded)](fully-expanded) version of an ACDC\
+[Fully (expanded)](fully-expanded) version of an ACDC  
 [Fully compact(ed)](fully-compact) version of an ACDC

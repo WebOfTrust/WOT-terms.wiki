@@ -3,7 +3,7 @@ The SSI Infrastructure consists of the technological components that are deploye
 Paraphrased by @henkvancann based on source [eSSIF-lab](https://essif-lab.github.io/framework/docs/terms/ssi-infrastructure)
 
 ## Purpose
-The SSI Infrastructure supports the sustainable functionality of [parties](https://essif-lab.github.io/framework/docs/terms/party) by providing IT services and facilities necessary for (electronic) [transactions](https://essif-lab.github.io/framework/docs/terms/transaction) to be negotiated and executed.\
+The SSI Infrastructure supports the sustainable functionality of [parties](https://essif-lab.github.io/framework/docs/terms/party) by providing IT services and facilities necessary for (electronic) [transactions](https://essif-lab.github.io/framework/docs/terms/transaction) to be negotiated and executed.  
 Source [eSSIF-lab](https://essif-lab.github.io/framework/docs/terms/ssi-infrastructure)
 
 ## KERI and ACDC related

@@ -7,5 +7,5 @@ A mechanism that can unambiguously assess whether the information is/continues t
 - The streaming protocol CESR has verifiable integrity due to it's code tables and round-robin [composability](composability).
 
 ## See also
-[integrity](integrity)\
+[integrity](integrity)  
 [(complementary) integrity verification](complementary-integrity-verification)
