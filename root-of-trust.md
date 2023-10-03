@@ -1,3 +1,8 @@
+## Definition
+
+A root-of-trust is some component of a system that is [secure](security) by design and its security characteristics may be inherently trusted or relied upon by other components of the system.
+
+
 #### Root-of-trust
 
 Replace human basis-of-trust with cryptographic root-of-trust. With verifiable digital signatures from asymmetric key cryptography we may not trust in “what” was said, but we may trust in “who” said it.  
