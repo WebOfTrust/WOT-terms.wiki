@@ -2,7 +2,7 @@
 
 The quality of having an objectively verifiable origin ; contrast [veracity](veracity). When a newspaper publishes a story about an event, every faithful reproduction of that story may be *authentic* &mdash; but that does not mean the story was *true* (has *veracity*).
 
-Authenticity is strongly related to [security](security). Ideally it should be [verifiable](verifiable) (to a [root-of-trust](root-of-trust)). The future picture therein is the [Authentic Web](authentic-web).
+Authenticity is strongly related to digital [security](security). Ideally it should be [verifiable](verifiable) (to a [root-of-trust](root-of-trust)). The future picture therein is the [Authentic Web](authentic-web).
 
 ## KERI related
 The three properties, authenticity, confidentiality, and privacy inhabit a trade space. ...
