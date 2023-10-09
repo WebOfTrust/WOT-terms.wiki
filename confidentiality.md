@@ -11,6 +11,7 @@ The ToIP [design goals](https://github.com/trustoverip/TechArch/blob/main/spec.m
 
 More on [Source](https://github.com/SmithSamuelM/Papers/blob/master/whitepapers/SPAC_Message.md) Samuel Smith SPAC whitepaper.
 
+
 ## Also see
 - [authenticity](authenticity)
 - [privacy](privacy)
