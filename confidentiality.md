@@ -1,5 +1,5 @@
 ## Definition
-Confidentiality involves a set of rules or a promise usually executed through [confidentiality agreements](https://en.wikipedia.org/wiki/Confidentiality_agreements) that limits the access or places restrictions on certain types of information.  
+All statements in a conversation are only known by the parties to that conversation. Confidentiality involves a set of rules or a promise usually executed through [confidentiality agreements](https://en.wikipedia.org/wiki/Confidentiality_agreements) that limits the access or places restrictions on certain types of information.  
 More on source [Wikipedia](https://en.wikipedia.org/wiki/Confidentiality)
 
 ## KERI related
