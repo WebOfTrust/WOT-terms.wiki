@@ -4,5 +4,5 @@ The BADA security model provides a degree of [replay attack](replay-attack) prot
 BADA is part of [KERI](KERI)'s [Zero Trust Computing Architecture for Data Management](https://hackmd.io/Qsrfj7Y-TIGl5ESvrxWGxw): How to support Secure Async Data Flow Routing in KERI enabled Applications.
 
 ## See also
-[Run off the crud](./run-off-the-crud.md)
-[RUN](read-update-nullify)
+- [Run off the crud](./run-off-the-crud.md)
+- [RUN](read-update-nullify)
