@@ -1,5 +1,5 @@
 ## Definition
-Cryptographic commitment to next rotated key set in previous rotation or inception event.
+Cryptographic commitment to next rotated key set in previous rotation or [inception event](inception-event).
 
 ## Rotation
 The main purpose of [key rotation](rotation) it to either prevent or recover from a successful compromise of one or more private keys by an exploiter. Given a potentially compromised private key, an exploiter could sign statements and even capture full control over the identifier by rotating the current key pair. 
