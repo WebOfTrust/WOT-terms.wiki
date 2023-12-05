@@ -10,4 +10,4 @@ So a stream is either sniffable or not, when it has or has not the fore-mentione
 Source: Sam Smith, Zoom Meeting KERI, Dec 5 2023
 
 ## Related
-[Sniffable](sniffable)
+[Sniffer](sniffer)
