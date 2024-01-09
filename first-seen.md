@@ -5,4 +5,5 @@
 ## The rule
 First seen, always seen, never unseen.  
 Everyone can have a different _first-seen_ number.  
+Nobody can see the original errorness KEL after they see a corrected KEL.  
 More [here](https://trustoverip.github.io/tswg-keri-specification/#superseding-rules-for-recovery-at-a-given-location-sn-sequence-number)
