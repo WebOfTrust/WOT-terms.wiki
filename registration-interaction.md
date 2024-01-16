@@ -5,7 +5,7 @@ The [Credential](virtual-credential) is like a bearer token. Does it matter if t
 Source: Samuel Smith / Daniel Hardman / Lance Byrd - Zoom meeting KERI Suite Jan 16 2024; discussion minute 30-60 min
 
 ## Replay attack prevention
-is important, depending on the context or governance model, the issuance need / should / could be signed.
+is important, depending on the context or governance model the issuance itself needs / should / could be signed.
 
 ### Also see
-[Access controlled interaction](access-controlled-interaction)
+[Access-controlled interaction](access-controlled-interaction)
