@@ -1,9 +1,11 @@
 ## Definition
-| TBW 1 |  
-Source: Samuel Smith / Daniel Hardman - Zoom meeting KERI Suite Jan 16 2024; discussion minute 30-45 min
+Setup/Registration interaction, new AID and authorization to establish access control. You present a ([vLEI](vLEI)) credential. You don't want that captured and misused. Narrowing the scope to a certain role (e.g. Document Submitter) is a pre-registration via [delegatable](delegation) authority.
+
+The [Credential](virtual-credential) is like a bearer token. Does it matter if the credential was delivered by the [issuee](issuee)? The token is [proof of the authorization](proof-of-authority), but does the delivery require the issuee signature? Depends on the context. If it is an idempotent process resubmission has no effect. 
+Source: Samuel Smith / Daniel Hardman / Lance Byrd - Zoom meeting KERI Suite Jan 16 2024; discussion minute 30-45 min
 
 ## Replay attack prevention
-is important | TBW 2 |
+is important, depending on the context or governance model, the issuance need / should / could be signed.
 
 ### Also see
 [Access controlled interaction](access-controlled-interaction)
