@@ -1,9 +1,10 @@
 ## Definition
-| TBW 1 |  
-Source: Samuel Smith / Daniel Hardman - Zoom meeting KERI Suite Jan 16 2024; discussion minute 30-45 min
+Access controlled actions like submitting a report. If you already have that report then load balancer needs a mechanism to drop repeated requests.
+  
+Source: Samuel Smith / Daniel Hardman / Lance Byrd - Zoom meeting KERI Suite Jan 16 2024; discussion minute 30-45 min
 
 ## Replay attack prevention
-is not important, only some DDOS-attack protection is important | TBW 2 |
+Replay attacks are less of a concern, other than DDoS attack using resubmissions. 
 
 ### Also see
 [Registration Interaction](registration-interaction)
