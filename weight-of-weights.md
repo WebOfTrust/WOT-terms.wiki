@@ -6,4 +6,4 @@ There are 2 levels in the multi-sign weighted thresholds of [multi-signatures](m
 All other use cases can be solved by other means in KERI (e.g. [delegation](delegation)).
 
 ## CESR related
-It also gives the advantages that the resulting [CESR](CESR) is more straightforward. It's hard to implement a recursive weight - of weights in CESR. And because of the alleged lack of use cases KERI don't need to go beyond two levels.
+It also gives the advantage that the resulting [CESR](CESR) is more straightforward. It's hard to implement a recursive weight - of weights in CESR. And because of the alleged lack of use cases, KERI don't need to go beyond two levels.
