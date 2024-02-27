@@ -1,15 +1,15 @@
-authoritative [ adjective/adverb ]
+<span class="<span class="kerific-match">kerific</span>-match">authoritative</span> [ adjective/adverb ]
 AI–generated Summary
-An identifier has control and is considered authoritative when it is accurate, renowned, honorable, and respected.
+An <span class="<span class="kerific-match">kerific</span>-match">identifier</span> has <span class="<span class="kerific-match">kerific</span>-match">control</span> and is considered <span class="<span class="kerific-match">kerific</span>-match">authoritative</span> when it is accurate, renowned, honorable, and respected.
 
-Definition
-Established control [authority](https://weboftrust.github.io/WOT-terms/docs/glossary/authority)+ over an identifier, that has received attestations to it, e.g. control over the identifier has been verified to its root-of-trust. So the (control over the) identifier is 'authoritative' because it can be considered accurate, renowned, honourable and / or respected.
-Also used to describe [PKI](https://weboftrust.github.io/WOT-terms/docs/glossary/PKI)+ key pairs that have this feature.
+<span class="<span class="kerific-match">kerific</span>-match">Definition</span>
+Established <span class="<span class="kerific-match">kerific</span>-match">control</span> [<span class="<span class="kerific-match">kerific</span>-match">authority</span>](https://weboftrust.github.io/WOT-terms/docs/<span class="<span class="kerific-match">kerific</span>-match">glossary</span>/<span class="<span class="kerific-match">kerific</span>-match">authority</span>)+ over an <span class="<span class="kerific-match">kerific</span>-match">identifier</span>, that has received attestations to it, e.g. <span class="<span class="kerific-match">kerific</span>-match">control</span> over the <span class="<span class="kerific-match">kerific</span>-match">identifier</span> has been verified to its root-of-<span class="<span class="kerific-match">kerific</span>-match">trust</span>. So the (<span class="<span class="kerific-match">kerific</span>-match">control</span> over the) <span class="<span class="kerific-match">kerific</span>-match">identifier</span> is '<span class="<span class="kerific-match">kerific</span>-match">authoritative</span>' because it can be considered accurate, renowned, honourable and / or respected.
+Also used to describe [<span class="<span class="kerific-match">kerific</span>-match">PKI</span>](https://weboftrust.github.io/WOT-terms/docs/<span class="<span class="kerific-match">kerific</span>-match">glossary</span>/<span class="<span class="kerific-match">kerific</span>-match">PKI</span>)+ <span class="kerific-match">key</span> pairs that have this feature.
 
-Four A’s of secure data control
-Author: creator, [source-of-truth](https://weboftrust.github.io/WOT-terms/docs/glossary/source-of-truth)+
-Authentic: provable origin, [root-of-trust](https://weboftrust.github.io/WOT-terms/docs/glossary/root-of-trust)+
-Authorized: consent, [loci-of-control](https://weboftrust.github.io/WOT-terms/docs/glossary/loci-of-control)+
-Authoritative: accurate, reputable
-"A4" data control securely is established via [self-certifying](https://weboftrust.github.io/WOT-terms/docs/glossary/self-certifying-identifier)+ pseudonymous identifiers
+Four A’s of <span class="kerific-match">secure</span> <span class="<span class="kerific-match">kerific</span>-match">data</span> <span class="<span class="kerific-match">kerific</span>-match">control</span>
+Author: creator, [source-of-truth](https://weboftrust.github.io/WOT-terms/docs/<span class="<span class="kerific-match">kerific</span>-match">glossary</span>/source-of-truth)+
+Authentic: provable origin, [root-of-<span class="<span class="kerific-match">kerific</span>-match">trust</span>](https://weboftrust.github.io/WOT-terms/docs/<span class="<span class="kerific-match">kerific</span>-match">glossary</span>/root-of-<span class="<span class="kerific-match">kerific</span>-match">trust</span>)+
+Authorized: consent, [loci-of-<span class="<span class="kerific-match">kerific</span>-match">control</span>](https://weboftrust.github.io/WOT-terms/docs/<span class="<span class="kerific-match">kerific</span>-match">glossary</span>/loci-of-<span class="<span class="kerific-match">kerific</span>-match">control</span>)+
+<span class="<span class="kerific-match">kerific</span>-match">Authoritative</span>: accurate, reputable
+"A4" <span class="<span class="kerific-match">kerific</span>-match">data</span> <span class="<span class="kerific-match">kerific</span>-match">control</span> securely is established via [self-certifying](https://weboftrust.github.io/WOT-terms/docs/<span class="<span class="kerific-match">kerific</span>-match">glossary</span>/self-certifying-<span class="<span class="kerific-match">kerific</span>-match">identifier</span>)+ <span class="kerific-match">pseudonymous</span> identifiers
 [Source](https://youtu.be/L82O9nqHjRE) Samuel M. Smith
