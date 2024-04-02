@@ -7,5 +7,5 @@ In contrast to typical, federated identifiers, [DIDs](https://www.w3.org/TR/did-
 [Source](https://www.w3.org/TR/did-core/) W3C.org.
 
 ## Technical presence
-[DIDs](https://www.w3.org/TR/did-core/#dfn-decentralized-identifiers) are [URIs](https://www.w3.org/TR/did-core/#dfn-uri) that associate a [DID subject](https://www.w3.org/TR/did-core/#dfn-did-subjects) with a [DID document](https://www.w3.org/TR/did-core/#dfn-did-documents) allowing trustable interactions associated with that subject.  
+_DIDs_ are _URIs_ that associate a _DID subject_ with a _DID document_ allowing trustable interactions associated with that subject.  
 [Source](https://www.w3.org/TR/did-core/) W3C.org.
