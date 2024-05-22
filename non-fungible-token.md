@@ -9,10 +9,10 @@ The ownership of an NFT is recorded in a blockchain, and can be transferred by t
 Because NFTs are uniquely identifiable assets, they differ from [cryptocurrencies](https://en.wikipedia.org/wiki/Cryptocurrencies), which are [fungible](https://en.wikipedia.org/wiki/Fungibility).
 
 ## KERI / ACDC related
-There's nothing "non fungible" about a non-fungible token in our perspective. It's just another unique identifier controlled by a public private key pair. The fact that an NFT uniquely identifies a digital entity isn't very impressive, because of their 
-- security fault : the security is dependent of the host ledger the NFT is anchored to.
-- transferability fault : you need a transaction to transfer ownership on the host blockchain, controlling keys can't be rotated
-- monitization fault : there's no good reason whatsoever to mingle the value aspect and the uniqueness property of a digital asset, and unfortunately that's what NFTs are doing.
+There's nothing "non fungible" about a non-fungible token in our perspective. It's just another unique identifier controlled by a public private key pair. The fact that NFTs uniquely identify a digital entity isn't very impressive, because of their
+- security flaw : the security is dependent on the host ledger the NFT is anchored to
+- transferability flaw : you need a transaction to transfer ownership on the host blockchain, controlling keys can't be rotated
+- monetization flaw : there's no good reason whatsoever to mingle the value aspect and the uniqueness property of a digital asset, unfortunately, that's what NFTs are doing.
 
 Because uniqueness tokenization "done right" is to be praised, **it's recommended to look into KERI identifiers and ACDC veracity claims to support the value of the identifiers**, whose monetary value can be recorded elsewhere and separate from the identifier system. Key (pre-)rotation can transfer ownership of a unique digital asset without the need of a transaction on a blockchain.
 
