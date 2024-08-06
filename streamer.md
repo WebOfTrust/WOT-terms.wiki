@@ -3,4 +3,5 @@
 
 It is akin to a cryptographic primitive yet is not a cryptographic primitive itself. 
 
-It supports [ESSR](ESSR) by making it easier to handle tunneled streams.
+It supports [ESSR](ESSR) by making it easier to handle tunneled streams.  
+Source: Kent Bull in chat Zoom meeting KERI Aug 6, 2024.
