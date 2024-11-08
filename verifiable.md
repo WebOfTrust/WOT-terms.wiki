@@ -1,4 +1,8 @@
 ## Definition
+a condition of a KEL: being internally consistent with the integrity of its backward and forward chaining digest and authenticity of its non-repudiable signatures.  
+Source: Dr. S. Smith
+
+## Explanation
 able to cryptographically verify a certain data structure on its [consistency](inconsistency) and its [authenticity](authenticity)
 
 ## KERI related
