@@ -1,5 +1,5 @@
 ## Definition
-a key event receipt log is a [KEL](kel) that also includes all the consistent key event receipt [Message](message)s created by the associated set of witnesses. See annex [Key event receipt log](key-event-receipt-log). 
+a key event receipt log is a [KEL](kel) that also includes all the consistent key event receipt [Message](message)s created by the associated set of witnesses. See annex [Key event receipt log](key-event-receipt-log).  
 Source: Dr. S.Smith
 
 ## Explanation
