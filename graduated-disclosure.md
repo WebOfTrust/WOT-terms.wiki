@@ -1,5 +1,5 @@
 ## Definition
-a disclosure of an ACDC that does not reveal its entire content in the initial interaction with the recipient and, instead, partially or selectively reveals only the information contained within the ACDC necessary to further a transaction with the recipient. A Graduated disclosure may involve multiple steps where more information is progressively revealed as the recipient satisfies the conditions set by the discloser. Compact disclosure, Partial disclosure, Selective disclosure, and Full disclosure are all Graduated disclosure mechanisms.  
+a disclosure of an [ACDC](ACDC) that does not reveal its entire content in the initial interaction with the recipient and, instead, partially or selectively reveals only the information contained within the ACDC necessary to further a transaction with the recipient. A Graduated disclosure may involve multiple steps where more information is progressively revealed as the recipient satisfies the conditions set by the [disclosed](disclosed). [Compact disclosure](compact-disclosure), [Partial disclosure](partial-disclosure), [Selective disclosure](selective-disclosure), and [Full disclosure](full-disclosure) are all Graduated disclosure mechanisms.  
 Source: Dr. S. Smith
 
 ## Explanation
