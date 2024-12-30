@@ -1,5 +1,5 @@
 ## definition
-The most compact form of an ACDC. This is the only signed variant of an ACDC and this signature is anchored in a transaction event log (TEL) for the ACDC.
+The most compact form of an [ACDC](ACDC). This is the only signed variant of an ACDC and this signature is anchored in a [transaction event log](transaction-event-log) (TEL) for the ACDC.
 This is one valid choice for an ACDC schema.   
 This form is part of the [graduated disclosure](graduated-disclosure) mechanism in ACDCs.
 
