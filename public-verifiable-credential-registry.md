@@ -1,5 +1,5 @@
 ## Definition
-is a form of a [Verifiable Data Registry](https://github.com/trustoverip/toip/wiki/credential-registry) that tracks the issuance/revocation state of credentials issued by the controller of the [KEL](key-event-log). Two types of TELs will be used for this purpose: [management TEL](management-transaction-event-log and [VC TEL](virtual-credential-transaction-event-log).
+is a form of a [Verifiable Data Registry](https://github.com/trustoverip/toip/wiki/credential-registry) that tracks the issuance/revocation state of credentials issued by the controller of the [KEL](key-event-log). Two types of TELs will be used for this purpose: [management TEL](management-transaction-event-log) and [VC TEL](virtual-credential-transaction-event-log).
 
 ### Explanation
 
