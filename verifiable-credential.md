@@ -8,4 +8,4 @@ Verifiable credentials (VCs) are an [open standard](https://en.wikipedia.org/wik
 Importantly, there are VC specification that provide a mechanism to express these sorts of [credentials](https://www.w3.org/TR/vc-data-model/#dfn-credential) on the Web _in a way that is_ cryptographically secure, privacy respecting, and machine-verifiable. [More](https://www.w3.org/TR/vc-data-model/)
 
 ## Also see
-[Virtual credentials](virtual-credential)
+[Virtual credentials](virtual-credential), that share a subset.
