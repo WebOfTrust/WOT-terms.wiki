@@ -15,7 +15,7 @@ Head over to:
 
 [ToIP general IT-terms glossary](https://trustoverip.github.io/ctwg-general-glossary)
 
-[KERI Suite main glossary](https://henkvancann.github.io/kerisuite-glossary)
+[KERI Suite main glossary](https://weboftrust.github.io/kerisuite-glossary)
 
 vLEI glossary: planned for April 2025
 
