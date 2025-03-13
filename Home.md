@@ -19,7 +19,7 @@ Head over to:
 
 vLEI glossary: planned for April 2025
 
-===
+=== Below is legacy ===
 
 The wiki also serves the glossary terms for the underlying and related techniques to ACDC, like KERI, CESR and OOBI.
 
