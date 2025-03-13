@@ -1,5 +1,26 @@
 ## Welcome to the WebofTrust terms wiki!
 
+LEGACY SOURCE MANAGEMENT TOOL FOR KERI SUITE TERMINOLOGY
+
+Edits of the wiki will have no effect anymore on the KERI Suite term definitions nor the educational resources of the KERI Suite.
+
+Head over to:
+- Docusaurus-based educational glossary of the KERI Suite:
+
+[KERI Suite educational sources and glossary](https://weboftrust.github.io/WOT-terms)
+
+- Spec-Up-T-based glossaries: 
+
+[ToIP main glossary](https://glossary.trustoverip.org)
+
+[ToIP general IT-terms glossary](https://trustoverip.github.io/ctwg-general-glossary)
+
+[KERI Suite main glossary](https://henkvancann.github.io/kerisuite-glossary)
+
+vLEI glossary: planned for April 2025
+
+===
+
 The wiki also serves the glossary terms for the underlying and related techniques to ACDC, like KERI, CESR and OOBI.
 
 There are a few [practical rules](https://wiki.trustoverip.org/display/HOME/Terms+Wikis) from the originator ToIP to get these wiki terms through their equivalent [github actions script](https://github.com/WebOfTrust/WOT-terms/actions/workflows/content-fetch-and-deploy-update-glossary.yml), please:
